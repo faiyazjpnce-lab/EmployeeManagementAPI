@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/EmployeeManagementAPI/.vs/EmployeeManagementAPI/v17
+/EmployeeManagementAPI/bin/Debug/net8.0
+/EmployeeManagementAPI/obj
